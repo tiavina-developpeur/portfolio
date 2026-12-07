@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Tiavina Andriamanohisoa, étudiant en informatique et futur développeur web.">
+  <title>Tiavina Andriamanohisoa – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#accueil" class="logo">Tiavina Andriamanohisoa</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Ouvrir le menu">
+      <label for="menu-toggle" class="burger" aria-hidden="true"><span></span></label>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== 1. ACCUEIL ========== -->
+    <section id="accueil" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hello">Bonjour, je suis</p>
+          <h1>Tiavina</h1>
+          <p class="subtitle">Étudiant en informatique | Aspirant Ingenieur Informatique</p>
+          <p class="lead">Bienvenue sur mon portfolio : vous y trouverez mon parcours, mes compétences et les projets que j'ai réalisés.</p>
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+            <a href="#contact" class="btn btn-ghost">Me contacter</a>
+          </div>
+        </div>
+        
+        <div class="portrait">
+          <img src="sary.jpeg" alt="Portrait de Tiavina">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. À PROPOS ========== -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2>À propos</h2>
+        <div class="about-grid">
+          <div class="about-main">
+            <p>Je m'appelle Tiavina, étudiant en deuxième année d'informatique à l'ISPM. Curieux et motivé, j'aime apprendre, relever de nouveaux défis et transformer mes idées en projets concrets.</p>
+            <p>Au fil de ma formation, j'acquiers des connaissances dans différents domaines de l'informatique, notamment la programmation, le développement web et les outils numériques. Je souhaite continuer à apprendre, améliorer mes compétences et participer à des projets qui me permettront de mettre en pratique mes connaissances.</p>
+          </div>
+          <div class="about-cards">
+            <article class="card">
+              <h3>Parcours académique</h3>
+              <p>Étudiant en deuxième année d'informatique à l'Institut Supérieur Polytechnique de Madagascar(ISPM).</p>
+            </article>
+            <article class="card">
+              <h3>Passions</h3>
+              <p>Programmation, jeux vidéo, sport, film</p>
+            </article>
+            <article class="card">
+              <h3>Objectifs professionnels</h3>
+              <p>Mon objectif professionnel est de devenir un développeur informatique compétent, capable de concevoir et de réaliser des applications et des solutions numériques innovantes. Je souhaite approfondir mes connaissances en programmation, développer mon expérience à travers des projets concrets et continuer à évoluer dans le domaine des nouvelles technologies.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. COMPÉTENCES ========== -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <h2>Compétences</h2>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Développement web</h3>
+            <ul class="skills">
+              <li><span>HTML5</span><div class="bar" style="--niveau:70%"></div></li>
+              <li><span>CSS3</span><div class="bar" style="--niveau:70%"></div></li>
+              <li><span>JavaScript</span><div class="bar" style="--niveau:10%"></div></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Langages</h3>
+            <ul class="skills">
+              <li><span>Python</span><div class="bar" style="--niveau:20%"></div></li>
+              <li><span>PHP</span><div class="bar" style="--niveau:20%"></div></li>
+              <li><span>Java</span><div class="bar" style="--niveau:15%"></div></li>
+              <li><span>C</span><div class="bar" style="--niveau:60%"></div></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Bureautique et outils</h3>
+            <ul class="tags">
+              <li>Word</li><li>Excel</li><li>PowerPoint</li>
+              <li>Xampp</li><li>VS Code</li><li>Code Blocks</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. PROJETS ========== -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2>Mes projets</h2>
+        <div class="projects-grid">
+          <article class="project">
+            <img src="Logo ifidy.jpg" alt="Logo du projet iFidy" class="thumb" loading="lazy">
+            <div class="project-body">
+              <h3>iFidy</h3>
+              <p>Développement d'un site web d'élection en ligne dans le cadre d'un projet académique en première année (L1). Cette plateforme avait pour objectif de faciliter le processus électoral en permettant aux utilisateurs de consulter les candidats et de participer à un vote en ligne.
+
+              Ce projet m'a permis de découvrir les bases de la conception web, de mettre en pratique mes connaissances en programmation et de développer mon esprit d'équipe ainsi que mes capacités à résoudre des problèmes.</p>
+              <h4 class="tech-title">Technologies utilisées</h4>
+                <ul class="tags">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>MySQL</li>
+                </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. FORMATION ========== -->
+    <section id="formation" class="section section-alt">
+      <div class="container">
+        <h2>Formation</h2>
+        <ol class="timeline">
+          <li>
+            <span class="date">2026-2027 (En cours)</span>
+            <h3>Licence 2 / Informatique, 2<sup>e</sup> année</h3>
+            <p>Institut Supérieur Polytechnique de Madagascar</p>
+          </li>
+          <li>
+            <span class="date">2025-2026</span>
+            <h3>Licence 1 / Informatique, 1<sup>re</sup> année</h3>
+            <p>Institut Supérieur Polytechnique de Madagascar</p>
+          </li>
+          <li>
+            <span class="date">2025</span>
+            <h3>Baccalauréat Série D</h3>
+            <p>LA PEPINIERE I Ambohipo</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 6. CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p>Une question, une proposition de stage ou un projet ? Écrivez-moi.</p>
+            <ul class="contact-list">
+              <li><strong>E-mail</strong> <a href="mailto:andriamanohisoatiavina@gmail.com">andriamanohisoatiavina@gmail.com</a></li>
+              <li><strong>GitHub</strong> <a href="https://github.com/tiavina-developpeur" target="_blank" rel="noopener">github.com/tiavina-developpeur</a></li>
+              <li><strong>Téléphone</strong> <a href="tel:+261386840755">+261 38 68 407 55</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Tiavina Andriamanohisoa. Portfolio réalisé en HTML5 et CSS3.</p>
+  </footer>
+
+</body>
+</html>
